@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+
+# Generated datasets and artifacts
+data/*.csv
+outputs/*
+!data/.gitkeep
+!outputs/.gitkeep
